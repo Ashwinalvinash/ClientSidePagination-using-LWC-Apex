@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Pagination demo">
+        <div class="slds-var-m-around_medium">
+            <template if:true={visibileContacts}>
+                <template for:each={visibileContacts} for:item="con">
+                    <p key={con.Id}>{con.Name}</p>
+                </template>
+
+            </template>
+
+            <div slot="footer">
+                <c-pagination records={totalContacts} onupdate={updateContactHandler}></c-pagination>
+
+            </div>
+
+        </div>
+        
+    </lightning-card>
+</template>
